@@ -19,7 +19,7 @@ Analyzer: <https://lygte-info.dk/review/Equipment%20Logic%20Analyzer%208%20chann
 All four have the same footprint; they differ in the power window (micro-USB on the 3B+, USB-C on the 4 and 5), height, and extra vents on the 4 and 5. Port positions come from the official Raspberry Pi drawings, not from measuring boards. A Pi 4 or 5 without a heatsink runs hot: check `vcgencmd measure_temp`.
 
 ## Files
-The STL files (base, lid, three logo parts and `corner-test.stl` for each version) are on MakerWorld, linked above; they are not in this repo.
+The STL files (base, lid, three logo parts for each version) are on MakerWorld, linked above; they are not in this repo.
 - `WIRING.md` – how the Pi, the analyzer and the 10-pin header connect.
 - `software/install.sh` – installs sigrok-cli, PulseView and the fx2lafw firmware on the Pi (not yet tried on a Pi).
 - `software/capture.sh` – captures 8 channels at 1 MHz to a `.sr` file for PulseView.
@@ -29,7 +29,7 @@ The STL files (base, lid, three logo parts and `corner-test.stl` for each versio
 ## Printing
 - 0.4 nozzle.
 - Lid with the artwork face on the bed; multicolour = `lid` + the three `logo_*` as parts of one object.
-- Print `corner-test.stl` first to check the analyzer seat (49 × 27.9 × 14.5 mm, 55.1 with the header collar).
+- Analyzer seat: 49 × 27.9 × 14.5 mm, 55.1 with the header collar. Units differ a little between sellers: check yours with calipers.
 - Pi hole pattern 58 × 49 mm (same on 3B+, 4, 5). With heatsink: 4 countersunk M2.5 screws from below (heatsink 7 mm thick). Without: 4 standoffs 4 mm tall with a pilot hole for a self-tapping screw.
 
 ## To verify
