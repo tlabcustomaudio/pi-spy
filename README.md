@@ -2,6 +2,8 @@
 
 3D-printable box for a **Raspberry Pi** and an **8-channel 24 MHz USB logic analyzer**, for sniffing digital signals (UART, I²C, SPI, …). The analyzer sits in its own shell, unopened. Only the Pi's power connector and the analyzer's 10-pin header are reachable from outside (plus a small hole for the Pi 5 power button). The lid closes with four snap teeth.
 
+**Ready-to-print STLs:** <https://makerworld.com/it/models/3754732-pi-spy-raspberry-pi-logic-analyzer-box#profileId-4320819> (MakerWorld)
+
 Analyzer: <https://lygte-info.dk/review/Equipment%20Logic%20Analyzer%208%20channels%2024MHz%20UK.html>
 
 ![lid](lid-preview.png)
