@@ -4,7 +4,9 @@
 
 **Ready-to-print STLs:** <https://makerworld.com/it/models/3754732-pi-spy-raspberry-pi-logic-analyzer-box#profileId-4320819> (MakerWorld)
 
-Analyzer: <https://lygte-info.dk/review/Equipment%20Logic%20Analyzer%208%20channels%2024MHz%20UK.html>
+Analyzer (Amazon.it): <https://www.amazon.it/dp/B0D868ST5C>
+
+Review of the same type: <https://lygte-info.dk/review/Equipment%20Logic%20Analyzer%208%20channels%2024MHz%20UK.html>
 
 ![lid](lid-preview.png)
 
